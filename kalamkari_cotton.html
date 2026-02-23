@@ -1,0 +1,1511 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bhavadharni Textile </title>
+
+  <!-- Tailwind CDN (quick prototype) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root{ --accent:#b8862b; --accent-600:#a6701c; }
+    /* Reduce logo + header height */
+#siteHeader .logo-img {
+  height: 80px !important;
+  width: 80px !important;
+  margin-top: 6px;        /* stops logo touching the top */
+}
+
+#siteHeader .header-inner {
+  height: 100px !important;   /* reduce header height */
+}
+
+/* Reduce gap between logo and menu */
+#siteHeader nav {
+  margin-left: 5px !important;
+}
+#siteHeader .header-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px !important;
+}    /* reduce from gap-4 */
+
+#siteHeader nav {
+  margin-left: 5px !important; /* reduce menu push */
+  gap: 20px !important;        /* override Tailwind gap-6 gap-10 */
+}
+
+    .nav-underline { position: relative; }
+    .nav-underline::after {
+      content:""; position:absolute; left:0; right:0; bottom:-6px; height:2px;
+      background:var(--accent); transform:scaleX(0); transform-origin:left;
+      transition: transform .28s cubic-bezier(.2,.9,.3,1);
+      border-radius:2px;
+    }
+    .nav-underline:hover::after, .nav-underline:focus::after { transform:scaleX(1); }
+
+    .card-img { aspect-ratio: 1 / 1; object-fit: cover; width:100%; border-radius:0.375rem; }
+
+    #siteHeader { background: transparent; }
+    #siteHeader.bg-white { background: rgba(255,255,255,0.98); box-shadow: 0 6px 18px rgba(12,12,12,0.06); }
+
+    .opacity-0 { opacity: 0; }
+    .translate-y-6 { transform: translateY(1.5rem); }
+    .translate-x-8 { transform: translateX(2rem); }
+    .opacity-100 { opacity: 1; }
+    .translate-y-0 { transform: translateY(0); }
+    .translate-x-0 { transform: translateX(0); }
+
+    .view-all-wrap { display:flex; justify-content:center; margin-top: 1rem; }
+
+  @media (max-width: 640px) {
+  #searchPanel {
+    top: 90px !important;
+    width: 94%;
+  }
+}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+  <!-- HEADER -->
+  <header id="siteHeader" class="fixed inset-x-0 top-0 z-50 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-3">
+
+    <!-- FLEX LAYOUT -->
+    <div class="flex items-center justify-between h-20 relative">
+
+      <!-- LEFT ICONS -->
+      <div class="flex items-center gap-20 text-xl">
+
+ 
+
+      <!-- LEFT: Hamburger (mobile only) -->
+      <div class="flex items-center">
+        <button id="btnHamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-amber-400">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+     
+
+      <!-- RIGHT: Desktop Nav + Icons -->
+      <div class="hidden md:flex justify-end items-center gap-9 lg:gap-6">
+        <a href="index.html" class="nav-underline text-sm font-medium">Home</a>
+
+          <!-- Mega menu: Churidar Material -->
+          <div class="relative group">
+            <button class="nav-underline text-sm font-medium inline-flex items-center gap-2" aria-expanded="false">
+              Churidar Material
+              <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06-.02L10 10.878l3.71-3.69a.75.75 0 111.06 1.06l-4.24 4.21a.75.75 0 01-1.06 0L5.25 8.25a.75.75 0 01-.02-1.04z" clip-rule="evenodd"/></svg>
+            </button>
+
+            <div class="mega absolute left-0 mt-3 hidden group-hover:block group-focus-within:block bg-white border rounded-lg shadow-lg p-6 z-50 max-w-[95vw] overflow-x-auto">
+              <div class="grid grid-cols-4 gap-6 min-w-[850px]">
+                <div>
+                   <h4 class="font-semibold mb-3">Cotton Churidar Materials</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li><a class="hover:underline" href="kota.html">Kota</a></li>
+                    <li><a class="hover:underline" href="jaipur_cotton.html">Jaipur Cotton</a></li>
+                    <li><a class="hover:underline" href="jamdani_cotton.html">Jamdani Cotton</a></li>
+                    <li><a class="hover:underline" href="bandhini_cotton.html">Bandhini Cotton</a></li>
+                    <li><a class="hover:underline" href="kalamkari_cotton.html">Kalamkari Cotton</a></li>
+                    <li><a class="hover:underline" href="premium_ikkat_cotton.html">Premium Ikkat Cotton</a></li>
+                     <li><a class="hover:underline" href="premium_chettinadu_cotton.html">Premium Chettinadu Cotton</a></li>
+                    <li><a class="hover:underline" href="pure_cotton_regular_office_wear.html">Pure Cotton Regular / Office Wear</a></li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-semibold mb-3">Silk Churidar Materials</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li><a class="hover:underline" href="raw_silk.html">Raw Silk</a></li>
+                     <li><a class="hover:underline" href="jaipur_silk.html">Jaipur Silk</a></li>
+                      <li><a class="hover:underline" href="banarasi_silk.html">Banarasi Silk</a></li>
+                      <li><a class="hover:underline" href="bandhini_silk.html">Bandhini Silk</a></li>
+                         <li><a class="hover:underline" href="premium_pattola_silk.html">Premium Pattola Silk</a></li>
+                  </ul>
+                </div>
+                <div>
+                 <h4 class="font-semibold mb-3">Fancy / Designer Churidar Materials</h4>
+                  <ul class="space-y-2 text-sm">
+                  <li><a class="hover:underline" href="premium_brasso.html">Premium Brasso</a></li>
+                    <li><a class="hover:underline" href="tussar_digital_silk.html">Tussar Digital Print</a></li>
+                    <li><a class="hover:underline" href="premium_georgette.html">Premium Georgette With Embroidery Yoke</a></li>
+                      <li><a class="hover:underline" href="linen_kota_digital_print.html">Linen Kota Digital Print</a></li>
+					  	   <li><a class="hover:underline" href="mul_mul_hakkoba.html">Mul Mul Hakoba + Georgette Dupatta</a></li>
+                  </ul>
+                </div>
+               <div class="flex flex-col items-start"> <a href="index.html" target="_blank"> <img src="matrial1.png"
+                                            alt="feature" class="w-full h-36 object-cover rounded-md" /> </a>
+                                    <p class="mt-3 text-xs text-amber-700 font-semibold">Exclusive offers this week</p>
+                                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mega menu: Saree -->
+          <div class="relative group">
+            <button class="nav-underline text-sm font-medium inline-flex items-center gap-2" aria-expanded="false">
+              Authentic Saree Collections
+              <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06-.02L10 10.878l3.71-3.69a.75.75 0 111.06 1.06l-4.24 4.21a.75.75 0 01-1.06 0L5.25 8.25a.75.75 0 01-.02-1.04z" clip-rule="evenodd"/></svg>
+            </button>
+
+            <div class="mega absolute left-0 mt-3 hidden group-hover:block group-focus-within:block bg-white border rounded-lg shadow-lg p-6 z-50 max-w-[95vw] overflow-x-auto">
+              <div class="grid grid-cols-4 gap-6 min-w-[700px]">
+                <div>
+                   <h4 class="font-semibold mb-3">Cotton Sarees</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li><a class="hover:underline" href="linen.html">Linen</a></li>
+                    <li><a class="hover:underline" href="handblock.html">Handblock</a></li>
+                    <li><a class="hover:underline" href="fancy_cotton.html">Fancy Cotton</a></li>
+                    <li><a class="hover:underline" href="chanderi_cotton.html">Chanderi Cotton</a></li>
+                  </ul>
+                </div>
+                <div>
+                   <h4 class="font-semibold mb-3">Silk Saree</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li><a class="hover:underline" href="silk_print.html">Silk Print</a></li>
+                    <li><a class="hover:underline" href="pujan_silk.html">Pujan Silk</a></li>
+                    <li><a class="hover:underline" href="ikkat_beauty.html">Ikkat Beauty</a></li>
+                    <li><a class="hover:underline" href="kuppadam_silk.html">Kuppadam Silk</a></li>
+                    
+                  </ul>
+                </div>
+                <div>
+                 <h4 class="font-semibold mb-3">Fancy / Designer Saree</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li><a class="hover:underline" href="coming_soon.html">Sand Paints</a></li>
+                  </ul>
+                </div>
+                <div> <a href="index.html" target="_blank"> <img src="saree1.png"
+                                            alt="feature" class="w-full h-36 object-cover rounded-md" /> </a>
+                                    <p class="mt-3 text-xs text-amber-700 font-semibold">Exclusive offers this week</p>
+                                </div>
+              </div>
+            </div>
+          </div>
+
+          <a class="nav-underline text-sm font-medium" href="contact.html">Contact</a>
+       
+         </div>
+		  <!-- CENTER: Logo -->
+      <div class="flex justify-right">
+        <a href="index.html" class="flex items-center">
+          <img src="logo.png" alt="Bhavadharni Textile"
+               class="logo-img object-contain h-16 w-16" />
+        </a>
+      </div>
+
+          <!-- right: actions -->
+         
+<div class="flex items-center gap-20 sm:gap-10">
+            <!-- SEARCH ICON -->
+<button id="btnSearch" class="p-2 hover:bg-gray-100 rounded-full">
+  <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" stroke-width="2"
+       viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"></circle>
+    <path d="M16 16l4 4"></path>
+  </svg>
+</button>
+    <!-- Account & Cart icons -->
+          <a href="signup.html" aria-label="Account" class="p-2 rounded-full border hidden md:inline-flex items-center justify-center" title="Account">
+            <svg class="w-5 h-5 text-gray-700" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-4.4 0-8 2.2-8 4.9V22h16v-3.1c0-2.7-3.6-4.9-8-4.9z"/></svg>
+          </a>
+
+          <a href="cart.html" class="hidden md:inline-flex items-center gap-2 text-sm">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 3h18v4H3zM3 9h18v12a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+            <span class="sr-only">Cart</span>
+          </a>
+        </div>
+      </div>
+    </div>
+	<!-- SEARCH PANEL -->
+<div id="searchPanel"
+     class="hidden fixed left-1/2 -translate-x-1/2 top-20 w-[95%] max-w-4xl 
+            bg-white border shadow-xl rounded-xl p-6 z-[999]">
+
+  <div class="relative">
+    <input 
+      id="searchInput"
+      type="text"
+      placeholder="Search Cotton, Silk..."
+      class="w-full border p-3 rounded"
+    >
+
+    <button onclick="document.getElementById('searchPanel').classList.add('hidden')"
+            class="absolute top-3 right-3 text-xl">
+      ✕
+    </button>
+  </div>
+
+  <!-- RESULTS -->
+<div class="grid grid-cols-3 gap-6 mt-6 max-h-80 overflow-y-auto pr-2">
+
+
+    <div>
+      <h3 class="font-semibold text-gray-500 mb-3 text-sm">SUGGESTIONS</h3>
+      <ul id="suggestionList" class="space-y-2 text-gray-700 text-sm"></ul>
+    </div>
+
+    <div class="col-span-2">
+      <h3 class="font-semibold text-gray-500 mb-3 text-sm">PRODUCTS</h3>
+      <div id="productList" class="space-y-4"></div>
+    </div>
+
+  </div>
+</div>
+
+  <div class="grid grid-cols-3 gap-6 mt-6">
+
+    
+  </header>
+  <!-- MOBILE SIDEBAR -->
+  <aside id="mobileSidebar" class="fixed inset-y-0 left-0 w-[86vw] max-w-sm bg-white z-50 transform -translate-x-full transition-transform duration-300 shadow-xl" aria-hidden="true" data-cloak>
+    <div class="flex items-center justify-between p-4 border-b">
+      <a href="#" class="flex items-center gap-3">
+     <img src="logo.png" 
+     alt="Bhavadharni Textile" 
+     class="h-14 w-auto sm:h-16 md:h-20 lg:h-24 object-contain" />
+      </a>
+      <button id="btnClose" aria-label="Close" class="p-2 rounded-md focus:outline-none">✕</button>
+    </div>
+
+    <nav class="p-4">
+      <ul class="space-y-2">
+        <li><a href="index.html" class="block px-3 py-3 rounded-md font-semibold">Home</a></li>
+
+       <li>
+  <button class="w-full flex items-center justify-between px-3 py-3 rounded-md font-semibold mobile-parent">
+    Churidar Material <span>▸</span>
+  </button>
+
+  <ul class="pl-4 mt-2 hidden mobile-children space-y-1 text-sm">
+
+    <!-- Cotton -->
+    <li>
+      <button class="w-full flex justify-between items-center p-2 font-medium sub-parent">
+        Cotton Churidar Materials <span>▸</span>
+      </button>
+      <ul class="pl-4 mt-1 hidden sub-children space-y-1 text-sm">
+                    <li><a class="hover:underline" href="kota.html">Kota</a></li>
+                    <li><a class="hover:underline" href="jaipurcotton.html">Jaipur Cotton</a></li>
+                    <li><a class="hover:underline" href="jamdani_cotton.html">Jamdani Cotton</a></li>
+                    <li><a class="hover:underline" href="bandhini_cotton.html">Bandhini Cotton</a></li>
+                    <li><a class="hover:underline" href="kalamkari_cotton.html">Kalamkari Cotton</a></li>
+                    <li><a class="hover:underline" href="premium_ikkat_cotton.html">Premium Ikkat Cotton</a></li>
+                     <li><a class="hover:underline" href="premium_chettinadu_cotton.html">Premium Chettinadu Cotton</a></li>
+                    <li><a class="hover:underline" href="pure_cotton_regular_office_wear.html">Pure Cotton Regular / Office Wear</a></li>
+      </ul>
+    </li>
+
+    <!-- Silk -->
+    <li>
+      <button class="w-full flex justify-between items-center p-2 font-medium sub-parent">
+        Silk Churidar Materials <span>▸</span>
+      </button>
+      <ul class="pl-4 mt-1 hidden sub-children space-y-1 text-sm">
+                    <li><a class="hover:underline" href="raw_silk.html">Raw Silk</a></li>
+                     <li><a class="hover:underline" href="jaipur_silk.html">Jaipur Silk</a></li>
+                      <li><a class="hover:underline" href="banarasi_silk.html">Banarasi Silk</a></li>
+                      <li><a class="hover:underline" href="bandhini_silk.html">Bandhini Silk</a></li>
+                         <li><a class="hover:underline" href="premium_pattola_silk.html">Premium Pattola Silk</a></li>
+      </ul>
+    </li>
+
+    <!-- Designer -->
+    <li>
+      <button class="w-full flex justify-between items-center p-2 font-medium sub-parent">
+        Designer Churidar Materials <span>▸</span>
+      </button>
+      <ul class="pl-4 mt-1 hidden sub-children space-y-1 text-sm">
+                  <li><a class="hover:underline" href="premium_brasso.html">Premium Brasso</a></li>
+                    <li><a class="hover:underline" href="tussar_digital_silk.html">Tussar Digital Print</a></li>
+                    <li><a class="hover:underline" href="premium_georgette.html">Premium Georgette With Embroidery Yoke</a></li>
+                      <li><a class="hover:underline" href="linen_kota_digital_print.html">Linen Kota Digital Print</a></li>
+					   <li><a class="hover:underline" href="mul_mul_hakkoba.html">Mul Mul Hakoba + Georgette Dupatta</a></li>
+      </ul>
+    </li>
+
+  </ul>
+</li>
+       <li>
+  <button class="w-full flex items-center justify-between px-3 py-3 rounded-md font-semibold mobile-parent">
+    Authentic saree collections <span>▸</span>
+  </button>
+
+  <ul class="pl-4 mt-2 hidden mobile-children space-y-1 text-sm">
+
+    <!-- Cotton Sarees-->
+    <li>
+      <button class="w-full flex justify-between items-center p-2 font-medium sub-parent">
+        Cotton Sarees <span>▸</span>
+      </button>
+      <ul class="pl-4 mt-1 hidden sub-children space-y-1 text-sm">
+                    <li><a class="hover:underline" href="linen.html">Linen</a></li>
+                    <li><a class="hover:underline" href="handblock.html">Handblock</a></li>
+                    <li><a class="hover:underline" href="fancy_cotton.html">Fancy Cotton</a></li>
+                    <li><a class="hover:underline" href="chanderi_cotton.html">Chanderi Cotton</a></li>
+      </ul>
+    </li>
+
+    <!-- Silk Saree-->
+    <li>
+      <button class="w-full flex justify-between items-center p-2 font-medium sub-parent">
+        Silk Saree <span>▸</span>
+      </button>
+      <ul class="pl-4 mt-1 hidden sub-children space-y-1 text-sm">
+                    <li><a class="hover:underline" href="silk_print.html">Silk Print</a></li>
+                    <li><a class="hover:underline" href="pujan_silk.html">Pujan Silk</a></li>
+                    <li><a class="hover:underline" href="ikkat_beauty.html">Ikkat Beauty</a></li>
+                    <li><a class="hover:underline" href="kuppadam_silk.html">Kuppadam Silk</a></li>
+      </ul>
+    </li>
+
+    <!-- Designer Saree-->
+    <li>
+      <button class="w-full flex justify-between items-center p-2 font-medium sub-parent">
+        Designer Saree <span>▸</span>
+      </button>
+      <ul class="pl-4 mt-1 hidden sub-children space-y-1 text-sm">
+                   <li><a class="hover:underline" href="coming_soon.html">Sand Paints</a></li>
+
+      </ul>
+    </li>
+
+  </ul>
+</li>
+        <li><a href="contact.html" class="block px-3 py-3 rounded-md font-semibold">Contact</a></li>
+      </ul>
+
+      <div class="mt-6 border-t pt-4">
+        <a href="login.html" class="block text-center py-3 rounded-md bg-amber-600 text-white font-semibold">Log in</a>
+  
+      </div>
+    </nav>
+  </aside>
+
+  <!-- overlay -->
+  <div id="overlay" class="fixed inset-0 bg-black/40 z-40 hidden"></div>
+
+<div class="max-w-screen-xl mx-auto px-3 sm:px-6 lg:px-8">
+ <!-- PAGE WRAPPER -->
+
+<div class="bg-gray-50 text-gray-800 antialiased">
+
+ <!-- MAIN SECTION -->
+<main class="py-10 mt-28 px-1 sm:px-0">
+
+<!-- PAGE TITLE -->
+<div class="p-6">
+</div>
+      
+<!-- FILTER + COUNT ROW -->
+<div class="flex justify-between items-center bg-white sticky top-0 z-10">
+
+
+
+</div>
+ <!-- Title -->
+  <h1 class="text-4xl font-bold mb-10">Kalamkari  Cotton Churidar Material</h1>
+
+  <!-- LAYOUT -->
+  <div class="grid grid-cols-12 gap-8">
+
+    <!-- SIDEBAR -->
+<aside class="hidden md:block col-span-12 md:col-span-3 border-r md:pr-6">
+      
+      <h3 class="font-semibold mb-4">Filter:</h3>
+
+     <!-- Availability -->
+<div class="mb-8">
+  <h4 class="font-medium mb-3">Availability</h4>
+  <label class="flex items-center gap-2 mb-2">
+    <input type="checkbox" class="filter-check" value="in_stock">
+    In stock
+  </label>
+  <label class="flex items-center gap-2">
+    <input type="checkbox" class="filter-check" value="out_of_stock">
+    Out of stock
+  </label>
+</div>
+
+     <!-- Price -->
+<div class="mb-8">
+  <h4 class="font-medium mb-3">Price</h4>
+  <p class="text-sm mb-3">The highest price is Rs. 2,000.00</p>
+
+  <div class="flex items-center gap-4">
+    <input
+      id="priceMin"
+      type="number"
+      placeholder="From"
+      class="border rounded-full px-4 py-2 w-full"
+    >
+    <input
+      id="priceMax"
+      type="number"
+      placeholder="To"
+      class="border rounded-full px-4 py-2 w-full"
+    >
+  </div>
+</div>
+ </aside>
+
+    <!-- PRODUCT GRID -->
+    <div class="col-span-12 md:col-span-9">
+
+      <!-- Sort -->
+ <div class="hidden md:flex justify-end items-center gap-4 text-sm mb-6">
+  <label for="sortSelect">Sort by:</label>
+
+  <select id="sortSelect" class="border px-2 py-1 rounded">
+    <option value="">Best selling</option>
+    <option value="price_low">Price: Low to High</option>
+    <option value="price_high">Price: High to Low</option>
+  </select>
+
+  <span>6 products</span>
+</div>
+
+<!-- MOBILE FILTER BAR -->
+<div class="md:hidden flex justify-between items-center bg-white p-3 sticky top-[90px] z-20 border-b">
+  <button id="filterOpen"
+    class="flex items-center gap-2 text-sm font-medium border px-4 py-2 rounded-full">
+    ☰ Filter
+  </button>
+
+  <select id="sortSelectMobile" class="border px-3 py-2 rounded-full text-sm">
+    <option value="">Best selling</option>
+    <option value="price_low">Price: Low to High</option>
+    <option value="price_high">Price: High to Low</option>
+  </select>
+</div>
+<!-- MOBILE FILTER PANEL -->
+<aside id="mobileFilter"
+  class="fixed inset-y-0 right-0 w-[86vw] max-w-sm bg-white z-50 transform translate-x-full transition-transform duration-300 shadow-xl">
+
+  <div class="flex justify-between items-center p-4 border-b">
+    <h3 class="font-semibold">Filters</h3>
+    <button id="filterClose" class="text-xl">✕</button>
+  </div>
+
+  <div class="p-4 space-y-6">
+
+    <!-- Availability -->
+    <div>
+      <h4 class="font-medium mb-2">Availability</h4>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="filter-check" value="in_stock">
+        In stock
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="filter-check" value="out_of_stock">
+        Out of stock
+      </label>
+    </div>
+
+    <!-- Price -->
+    <div>
+      <h4 class="font-medium mb-2">Price</h4>
+      <div class="flex gap-3">
+        <input id="priceMinMobile" type="number" placeholder="From"
+          class="border rounded-full px-4 py-2 w-full">
+        <input id="priceMaxMobile" type="number" placeholder="To"
+          class="border rounded-full px-4 py-2 w-full">
+      </div>
+    </div>
+
+  </div>
+</aside>
+
+
+
+<!-- PRODUCTS GRID (8 visible initially) -->
+      <div id="productsGrid3" class="grid gap-6 grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <!-- 1 -->
+
+  <article class="group bg-white rounded-lg p-4 shadow hover:shadow-lg transition transform hover:-translate-y-1"
+         data-stock="10" data-price="1700">
+  <!-- IMAGE -->
+  <div class="relative w-full aspect-[3/4] overflow-hidden rounded-md">
+    <img
+      src="cotton_kalamkari/chennuri_kalamkari_ zivam_border.png"
+      alt=""
+      class="w-full h-full object-cover group-hover:scale-105 transition"
+    />
+	<button 
+  onclick="openZoom('cotton_kalamkari/chennuri_kalamkari_ zivam_border.png')"
+  class="absolute top-2 left-2 
+       bg-white w-7 h-7 flex items-center justify-center 
+       rounded-full shadow text-sm
+       opacity-0 translate-y-2
+       group-hover:opacity-100 group-hover:translate-y-0
+       transition duration-300">
+  🔍
+</button>
+  </div>
+
+  <!-- CONTENT -->
+  <h3 class="mt-3 font-semibold text-sm">
+Chennuri Kalamkari with Zivam Border  </h3>
+
+  <p class="text-sm font-bold mt-1">₹1700.00</p>
+
+  <!-- BUTTON -->
+ <button
+  class="mt-auto w-full text-sm py-2 rounded-md bg-amber-600 text-white"
+  onclick="showPopup(
+    'Chennuri Kalamkari with Zivam Border',
+    1850,
+    'cotton_kalamkari/chennuri_kalamkari_ zivam_border.png'
+  )">
+  Add to Cart
+</button>
+</article>
+		   
+		   
+
+        <!-- 2 -->
+  <article class="group bg-white rounded-lg p-4 shadow hover:shadow-lg transition transform hover:-translate-y-1"
+         data-stock="10" data-price="1700">
+  <!-- IMAGE -->
+  <div class="relative w-full aspect-[3/4] overflow-hidden rounded-md">
+    <img
+      src="cotton_kalamkari/chennuri_kalamkari_ zivam_border1.png"
+      alt=""
+      class="w-full h-full object-cover group-hover:scale-105 transition"
+    />
+	<button 
+  onclick="openZoom('cotton_kalamkari/chennuri_kalamkari_ zivam_border1.png')"
+  class="absolute top-2 left-2 
+       bg-white w-7 h-7 flex items-center justify-center 
+       rounded-full shadow text-sm
+       opacity-0 translate-y-2
+       group-hover:opacity-100 group-hover:translate-y-0
+       transition duration-300">
+  🔍
+</button>
+  </div>
+
+  <!-- CONTENT -->
+  <h3 class="mt-3 font-semibold text-sm">
+Chennuri Kalamkari with Zivam Border </h3>
+
+  <p class="text-sm font-bold mt-1">₹1700.00</p>
+
+  <!-- BUTTON -->
+ <button
+  class="mt-auto w-full text-sm py-2 rounded-md bg-amber-600 text-white"
+  onclick="showPopup(
+    'Chennuri Kalamkari with Zivam Border',
+    1200,
+    'cotton_kalamkari/chennuri_kalamkari_ zivam_border1.png'
+  )">
+  Add to Cart
+</button>
+</article>
+
+         <!-- 3 -->
+    
+  <article class="group bg-white rounded-lg p-4 shadow hover:shadow-lg transition transform hover:-translate-y-1"
+         data-stock="10" data-price="1200">
+  <!-- IMAGE -->
+  <div class="relative w-full aspect-[3/4] overflow-hidden rounded-md">
+    <img
+      src="cotton_kalamkari/cotton_kalamkari_shawl1.png"
+      alt=""
+      class="w-full h-full object-cover group-hover:scale-105 transition"
+    />
+	<button 
+  onclick="openZoom('cotton_kalamkari/cotton_kalamkari_shawl1.png')"
+  class="absolute top-2 left-2 
+       bg-white w-7 h-7 flex items-center justify-center 
+       rounded-full shadow text-sm
+       opacity-0 translate-y-2
+       group-hover:opacity-100 group-hover:translate-y-0
+       transition duration-300">
+  🔍
+</button>
+  </div>
+
+  <!-- CONTENT -->
+  <h3 class="mt-3 font-semibold text-sm">
+Cotton with Kalamkari Shawl set  </h3>
+
+  <p class="text-sm font-bold mt-1">₹1200.00</p>
+
+  <!-- BUTTON -->
+<button
+  class="mt-auto w-full text-sm py-2 rounded-md bg-amber-600 text-white"
+  onclick="showPopup(
+    'Cotton with Kalamkari Shawl set',
+    1200,
+    'cotton_kalamkari/cotton_kalamkari_shawl1.png'
+  )">
+  Add to Cart
+</button>
+</article>
+
+   <!-- 4 -->
+  <article class="group bg-white rounded-lg p-4 shadow hover:shadow-lg transition transform hover:-translate-y-1"
+         data-stock="10" data-price="1200">
+  <!-- IMAGE -->
+  <div class="relative w-full aspect-[3/4] overflow-hidden rounded-md">
+    <img
+      src="cotton_kalamkari/cotton_kalamkari_shawl2.png"
+      alt=""
+      class="w-full h-full object-cover group-hover:scale-105 transition"
+    />
+	<button 
+  onclick="openZoom('cotton_kalamkari/cotton_kalamkari_shawl2.png')"
+  class="absolute top-2 left-2 
+       bg-white w-7 h-7 flex items-center justify-center 
+       rounded-full shadow text-sm
+       opacity-0 translate-y-2
+       group-hover:opacity-100 group-hover:translate-y-0
+       transition duration-300">
+  🔍
+</button>
+  </div>
+
+  <!-- CONTENT -->
+  <h3 class="mt-3 font-semibold text-sm">
+Cotton with Kalamkari Shawl set </h3>
+
+  <p class="text-sm font-bold mt-1">₹1200.00</p>
+
+  <!-- BUTTON -->
+<button
+  class="mt-auto w-full text-sm py-2 rounded-md bg-amber-600 text-white"
+  onclick="showPopup(
+    'Cotton with Kalamkari Shawl set set',
+    1200,
+    'cotton_kalamkari/cotton_kalamkari_shawl2.png'
+  )">
+  Add to Cart
+</button>
+</article>
+   <!-- 5 -->
+
+  <article class="group bg-white rounded-lg p-4 shadow hover:shadow-lg transition transform hover:-translate-y-1"
+         data-stock="10" data-price="1200">
+  <!-- IMAGE -->
+  <div class="relative w-full aspect-[3/4] overflow-hidden rounded-md">
+    <img
+      src="cotton_kalamkari/cotton_kalamkari_shawl3.png"
+      alt=""
+      class="w-full h-full object-cover group-hover:scale-105 transition"
+    />
+	<button 
+  onclick="openZoom('cotton_kalamkari/cotton_kalamkari_shawl3.png')"
+  class="absolute top-2 left-2 
+       bg-white w-7 h-7 flex items-center justify-center 
+       rounded-full shadow text-sm
+       opacity-0 translate-y-2
+       group-hover:opacity-100 group-hover:translate-y-0
+       transition duration-300">
+  🔍
+</button>
+  </div>
+
+  <!-- CONTENT -->
+  <h3 class="mt-3 font-semibold text-sm">
+Cotton with Kalamkari Shawl set </h3>
+
+  <p class="text-sm font-bold mt-1">₹1200.00</p>
+
+  <!-- BUTTON -->
+<button
+  class="mt-auto w-full text-sm py-2 rounded-md bg-amber-600 text-white"
+  onclick="showPopup(
+    'Cotton with Kalamkari Shawl set',
+    1200,
+    'cotton_kalamkari/cotton_kalamkari_shawl3.png'
+  )">
+  Add to Cart
+</button>
+</article>
+   <!-- 6 -->
+   
+  <article class="group bg-white rounded-lg p-4 shadow hover:shadow-lg transition transform hover:-translate-y-1"
+         data-stock="10" data-price="1350">
+  <!-- IMAGE -->
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-md">
+
+    <img
+      src="cotton_kalamkari/kalamkari_cotton1.png"
+      alt=""
+      class="w-full h-full object-cover group-hover:scale-105 transition"
+    />
+	<button 
+  onclick="openZoom('cotton_kalamkari/kalamkari_cotton1.png')"
+  class="absolute top-2 left-2 
+       bg-white w-7 h-7 flex items-center justify-center 
+       rounded-full shadow text-sm
+       opacity-0 translate-y-2
+       group-hover:opacity-100 group-hover:translate-y-0
+       transition duration-300">
+  🔍
+</button>
+  </div>
+
+  <!-- CONTENT -->
+  <h3 class="mt-3 font-semibold text-sm">
+Kalamkari Cotton set </h3>
+
+  <p class="text-sm font-bold mt-1">₹1350.00</p>
+
+  <!-- BUTTON -->
+<button
+  class="mt-auto w-full text-sm py-2 rounded-md bg-amber-600 text-white"
+  onclick="showPopup(
+    'Kalamkari Cotton set',
+    1200,
+    'cotton_kalamkari/kalamkari_cotton1.png'
+  )">
+  Add to Cart
+</button>
+</article>
+<!-- 7 -->
+   
+  <article class="group bg-white rounded-lg p-4 shadow hover:shadow-lg transition transform hover:-translate-y-1"
+         data-stock="10" data-price="1350">
+  <!-- IMAGE -->
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-md">
+
+    <img
+      src="cotton_kalamkari/kalamkari_cotton2.png"
+      alt=""
+      class="w-full h-full object-cover group-hover:scale-105 transition"
+    />
+	<button 
+  onclick="openZoom('cotton_kalamkari/kalamkari_cotton2.png')"
+  class="absolute top-2 left-2 
+       bg-white w-7 h-7 flex items-center justify-center 
+       rounded-full shadow text-sm
+       opacity-0 translate-y-2
+       group-hover:opacity-100 group-hover:translate-y-0
+       transition duration-300">
+  🔍
+</button>
+  </div>
+
+  <!-- CONTENT -->
+  <h3 class="mt-3 font-semibold text-sm">
+Kalamkari Cotton set </h3>
+
+  <p class="text-sm font-bold mt-1">₹1350.00</p>
+
+  <!-- BUTTON -->
+<button
+  class="mt-auto w-full text-sm py-2 rounded-md bg-amber-600 text-white"
+  onclick="showPopup(
+    'Kalamkari Cotton set',
+    1200,
+    'cotton_kalamkari/kalamkari_cotton2.png'
+  )">
+  Add to Cart
+</button>
+</article>
+
+<!-- 8 -->
+   
+  <article class="group bg-white rounded-lg p-4 shadow hover:shadow-lg transition transform hover:-translate-y-1"
+         data-stock="10" data-price="1350">
+  <!-- IMAGE -->
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-md">
+
+    <img
+      src="cotton_kalamkari/kalamkari_cotton3.png"
+      alt=""
+      class="w-full h-full object-cover group-hover:scale-105 transition"
+    />
+	<button 
+  onclick="openZoom('cotton_kalamkari/kalamkari_cotton3.png')"
+  class="absolute top-2 left-2 
+       bg-white w-7 h-7 flex items-center justify-center 
+       rounded-full shadow text-sm
+       opacity-0 translate-y-2
+       group-hover:opacity-100 group-hover:translate-y-0
+       transition duration-300">
+  🔍
+</button>
+  </div>
+
+  <!-- CONTENT -->
+  <h3 class="mt-3 font-semibold text-sm">
+Kalamkari Cotton set </h3>
+
+  <p class="text-sm font-bold mt-1">₹1350.00</p>
+
+  <!-- BUTTON -->
+<button
+  class="mt-auto w-full text-sm py-2 rounded-md bg-amber-600 text-white"
+  onclick="showPopup(
+    'Kalamkari Cotton set',
+    1200,
+    'cotton_kalamkari/kalamkari_cotton3.png'
+  )">
+  Add to Cart
+</button>
+</article>
+     </div>
+
+ 
+    <!-- INFO / CTA STRIP -->
+    <section class="bg-white border-t py-8 mt-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row gap-6 justify-between items-center">
+        <div class="flex items-center gap-4">
+          <div class="text-4xl">🚚</div>
+          <div>
+            <div class="font-semibold">Worldwide Shipping</div>
+            <div class="text-sm text-gray-600">We deliver anywhere you are</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="text-4xl">🧵</div>
+          <div>
+            <div class="font-semibold">Custom Stitching Available</div>
+            <div class="text-sm text-gray-600">Get it stitched your way – just ask us!</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="text-4xl">🤝</div>
+          <div>
+            <div class="font-semibold">Bulk Orders Welcome</div>
+            <div class="text-sm text-gray-600">Special care and pricing for large orders</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER + NEWSLETTER -->
+  <!-- FOOTER -->
+<footer class="bg-gray-800 text-gray-100 mt-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Column 1 -->
+      <div>
+        <h5 class="font-semibold">Quick Links</h5>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="#" class="hover:underline">Shop</a></li>
+          <li><a href="#" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2 -->
+      <div>
+        <h5 class="font-semibold">Orders & Returns</h5>
+        <ul class="mt-4 text-sm space-y-2">
+          <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+          <li><a href="#" class="hover:underline">Return and Refund Policy</a></li>
+          <li><a href="#" class="hover:underline">Terms & Conditions</a></li>
+          <li><a href="#" class="hover:underline">Shipping Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div>
+        <h5 class="font-semibold">Contact Us</h5>
+        <p class="mt-3 text-sm">
+          Phone: +91 96000 79905<br>
+          East pattamar street,<br>
+          Madurai–625002.
+        </p>
+
+        <p class="mt-3 text-sm">
+          Email: bhavadaranitextile.com
+        </p>
+
+        <!-- Social Icons BELOW EMAIL -->
+        <div class="flex gap-4 mt-4 text-2xl">
+          <a href="#" class="hover:opacity-70"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:opacity-70"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="hover:opacity-70"><i class="fab fa-facebook"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-12 border-t pt-6 text-sm text-gray-400">© 2025 Bhavadharni Textile. All rights reserved.</div> </div>
+
+  </div>
+</footer>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919600079905" target="_blank" class="fixed right-5 bottom-5 z-50 whats rounded-full p-3 bg-green-500 flex items-center justify-center">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="whatsapp" class="w-7 h-7" />
+  </a>
+<div id="addedToCartPopup"
+     class="fixed top-4 right-4 w-80 bg-white shadow-xl rounded-lg border p-4 z-50
+            transition-all duration-300 opacity-0 translate-y-4 pointer-events-none">
+
+  <div class="flex justify-between items-center mb-3">
+    <p class="text-sm text-gray-700 flex items-center gap-1">
+      <span class="text-green-600 text-lg">✔</span> Item added to your cart
+    </p>
+    <button onclick="closePopup()" class="text-gray-600 hover:text-black text-xl">&times;</button>
+  </div>
+
+  <div class="flex gap-3 mb-4">
+    <img id="popupImg" src="" class="w-16 h-20 object-cover rounded" />
+    <div class="text-sm text-gray-800">Product added successfully</div>
+  </div>
+
+  <div class="flex flex-col gap-2">
+<a href="cart.html" class="border py-2 rounded-md text-center text-sm">
+  View Cart
+</a>
+
+<a href="checkout.html" class="bg-black text-white py-2 rounded-md text-center text-sm">
+  Checkout
+</a>
+    <button onclick="closePopup()" class="text-sm text-gray-700 underline">
+      Continue shopping
+    </button>
+  </div>
+</div>
+
+ <!-- Inline JS -->
+ <script>
+/* ---------------------------
+   HEADER SCROLL EFFECT
+---------------------------- */
+const header = document.getElementById("siteHeader");
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 10) header.classList.add("bg-white");
+  else header.classList.remove("bg-white");
+});
+
+/* ---------------------------
+   MOBILE SIDEBAR
+---------------------------- */
+const btnHamburger = document.getElementById("btnHamburger");
+const btnClose = document.getElementById("btnClose");
+const sidebar = document.getElementById("mobileSidebar");
+const overlay = document.getElementById("overlay");
+
+btnHamburger.addEventListener("click", () => {
+  sidebar.classList.remove("-translate-x-full");
+  overlay.classList.remove("hidden");
+});
+
+btnClose.addEventListener("click", closeSidebar);
+overlay.addEventListener("click", closeSidebar);
+
+function closeSidebar() {
+  sidebar.classList.add("-translate-x-full");
+  overlay.classList.add("hidden");
+}
+
+/* ---------------------------
+   MOBILE MENU DROPDOWN
+---------------------------- */
+document.querySelectorAll(".mobile-parent").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const child = btn.nextElementSibling;
+    child.classList.toggle("hidden");
+  });
+});
+
+const btnSearch = document.getElementById("btnSearch");
+const searchPanel = document.getElementById("searchPanel");
+const input = document.getElementById("searchInput");
+
+
+/* SECOND LEVEL MOBILE DROPDOWN */
+document.querySelectorAll(".sub-parent").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const sub = btn.nextElementSibling;
+    sub.classList.toggle("hidden");
+  });
+});
+// OPEN SEARCH PANEL
+btnSearch.onclick = () => {
+  searchPanel.classList.remove("hidden");
+  input.focus();
+};
+
+
+
+// SAMPLE SUGGESTIONS + PRODUCTS
+const suggestions = [
+  { name: "Kota", link: "kota.html", category: "cotton" },
+  { name: "Jaipur Cotton", link: "jaipur_cotton.html", category: "cotton" },
+  { name: "Jamdani Cotton", link: "jamdani_cotton.html", category: "cotton" },
+  { name: "Bandhini Cotton", link: "bandhini_cotton.html", category: "cotton" },
+  { name: "Kalamkari Cotton", link: "kalamkari_cotton.html", category: "cotton" },
+  { name: "Premium Ikkat Cotton", link: "premium_ikkat_cotton.html", category: "cotton" },
+  { name: "Premium Chettinadu Cotton", link: "premium_chettinadu_cotton.html", category: "cotton" },
+  { name: "Pure Cotton Regular / Office Wear", link: "pure_cotton_regular_office_wear.html", category: "cotton" },
+  { name: "Raw Silk", link: "raw_silk.html", category: "silk" },
+  { name: "Jaipur Silk", link: "jaipur_silk.html", category: "silk" },
+  { name: "Banarasi Silk", link: "banarasi_silk.html", category: "silk" },
+  { name: "Bandhini Silk", link: "bandhini_silk.html", category: "silk" },
+  { name: "Premium Pattola Silk", link: "premium_pattola_silk.html", category: "silk" },
+  { name: "Premium Brasso", link: "premium_brasso.html", category: "fancy" },
+  { name: "Tussar Digital Print", link: "tussar_digital_silk.html", category: "fancy" },
+  { name: "Premium Georgette With Embroidery Yoke", link: "premium_georgette.html", category: "fancy" },
+  { name: "Linen Kota Digital Print", link: "linen_kota_digital_print.html", category: "fancy" },
+   { name: "Mul Mul Hakoba + Georgette Dupatta", link: "mul_mul_hakkoba.html", category: "fancy" },
+  { name: "Linen saree", link: "linen.html", category: "cotton saree" },
+  { name: "Handblock saree", link: "handblock.html", category: "cotton saree" },
+  { name: "Fancy Cotton saree", link: "fancy_cotton.html", category: "cotton saree" },
+  { name: "Chanderi Cotton saree", link: "chanderi_cotton.html", category: "cotton saree" },
+  { name: "Silk Print saree", link: "silk_print.html", category: "silk saree" },
+  { name: "Pujan Silk saree", link: "handblock.html", category: "silk saree" },
+  { name: "Ikkat Beauty saree", link: "ikkat_beauty.html", category: "silk saree" },
+  { name: "Kuppadam Silk saree", link: "silk_print.html", category: "silk saree" },
+  { name: "Sand Paints saree", link: "coming_soon.html", category: "fancy saree" }
+];
+
+const products = [
+  { 
+    name: "Kota", 
+    price: "Rs. 1850", 
+    img: "kota/premium_kota.png", 
+    link: "kota.html", 
+    category: "cotton" 
+  },
+ 
+    { 
+    name: "Jaipur Cotton", 
+    price: "Rs. 1200", 
+    img: "jaipur_cotton/jaipur_cotton1.png", 
+    link: "jaipur_cotton.html", 
+    category: "cotton" 
+  },
+    {
+    name: "Jamdani Cotton", 
+    price: "Rs. 1700", 
+    img: "jamdani_cotton/jamdani_cotton.jpg", 
+    link: "jamdani_cotton.html", 
+    category: "cotton" 
+  },
+  { 
+    name: "Bandhini Cotton", 
+    price: "Rs. 950", 
+    img: "bhandhini_cotton/bhandhini_cotton1.png", 
+    link: "bandhini_cotton.html", 
+    category: "cotton" 
+  },
+   { 
+    name: "chennuri kalamkari with zivam border", 
+    price: "Rs. 1450", 
+    img: "cotton_kalamkari/chennuri_kalamkari_ zivam_border.png", 
+    link: "kalamkari_cotton.html", 
+    category: "cotton" 
+  },
+
+  { 
+    name: "Pure Cotton Regular / Office Wear", 
+    price: "Rs. 980", 
+    img: "pure_cotton  office_collection_set/office_collection1.jpeg", 
+    link: "office_collection1.html", 
+    category: "cotton" 
+  },
+  { 
+    name: "Raw Silk", 
+    price: "Rs. 1600", 
+    img: "raw_silk/raw_silk_high.png", 
+    link: "raw_silk.html", 
+    category: "silk" 
+  },
+  { 
+    name: "Jaipur Silk", 
+    price: "Rs. 999", 
+    img: "Jaipur_silk_set/Jaipur_silk1.jpeg", 
+    link: "jaipur_silk.html", 
+    category: "silk" 
+  },
+  { 
+    name: "Banarasi Silk", 
+    price: "Rs. 1850", 
+    img: "banarasi_silk_set/banarasi_silk_high.png", 
+    link: "banarasi_silk.html", 
+    category: "silk" 
+  },
+  { 
+    name: "Bandhini Silk", 
+    price: "Rs. 1450", 
+    img: "bhandini_silk_set/bhandini_silk1.jpeg", 
+    link: "bandhini_silk.html", 
+    category: "silk" 
+  },
+  { 
+    name: "Premium Pattola Silk", 
+    price: "Rs. 1800", 
+    img: "premium_pattola_silk_set/pattola_silk1.jpeg", 
+    link: "premium_pattola_silk.html", 
+    category: "silk" 
+  },
+  { 
+    name: "Premium Brasso", 
+    price: "Rs. 1750", 
+    img: "Premium_brasso/premium_brasso1.png", 
+    link: "premium_brasso.html", 
+    category: "fancy" 
+  },
+  { 
+    name: "Tussar Digital Print", 
+    price: "Rs. 1950", 
+    img: "tussar_digital_silk/tussar_digital_silk.png", 
+    link: "tussar_digital_silk.html", 
+    category: "fancy" 
+  },
+  { 
+    name: "Premium Georgette With Embroidery Yoke", 
+    price: "Rs. 1700", 
+    img: "premium_georgette/georgette1.jpeg", 
+    link: "premium_georgette.html", 
+    category: "fancy" 
+  },
+  { 
+    name: "Linen Kota Digital Print", 
+    price: "Rs. 1850", 
+    img: "premium_linen/premium_linen.png", 
+    link: "linen_kota_digital_print.html", 
+    category: "fancy" 
+  },  
+  { 
+    name: "Mul Mul Hakoba + Georgette Dupatta", 
+    price: "Rs. 1800", 
+    img: "mul_mul_hakkoba/mul_mul_hakkoba.png", 
+    link: "mul_mul_hakkoba.html", 
+    category: "fancy" 
+  },
+  { 
+    name: "Linen saree", 
+    price: "Rs. 850", 
+    img: "linen_saree/linen_saree.png", 
+    link: "linen.html", 
+    category: "cotton saree"
+  },
+  { 
+    name: "Handblock saree", 
+    price: "Rs. 1500", 
+    img: "handblock_saree/handblock_saree.png", 
+    link: "handblock.html", 
+    category: "cotton saree"
+  },
+  { 
+    name: "Fancy Cotton", 
+    price: "Rs. 1200", 
+    img: "fancy_cotton_saree/fancy_cotton_saree.png", 
+    link: "fancy_cotton.html", 
+    category: "cotton saree" 
+  },
+  { 
+    name: "Chanderi Cotton", 
+    price: "Rs. 1200", 
+    img: "chanderi_saree/chanderi_saree_high.png", 
+    link: "chanderi_cotton.html", 
+    category: "cotton saree" 
+  },
+  { 
+    name: "Silk Print", 
+    price: "Rs. 980", 
+    img: "silk_print_saree/silk_print_saree.png", 
+    link: "silk_print.html", 
+    category: "silk saree" 
+  },
+  { 
+    name: "Pujan Silk", 
+    price: "Rs. 950", 
+    img: "pujan_silk_saree/pujan_silk_saree.png", 
+    link: "handblock.html", 
+    category: "silk saree" 
+  },
+  { 
+    name: "Ikkat Beauty", 
+    price: "Rs. 1200", 
+    img: "ikkat_beauty_saree/ikkat_beauty_saree.png", 
+    link: "ikkat_beauty.html", 
+    category: "silk saree" 
+  },
+  { 
+    name: "Kuppadam Silk", 
+    price: "Rs. 1050", 
+    img: "kuppadam_silk_saree/kuppadam_silk_saree.png", 
+    link: "silk_print.html", 
+    category: "silk saree" 
+  }
+];
+
+const suggestionList = document.getElementById("suggestionList");
+const productList = document.getElementById("productList");
+
+input.addEventListener("input", function () {
+  const q = this.value.toLowerCase().trim();
+
+  if (q === "") {
+    suggestionList.innerHTML = "";
+    productList.innerHTML = "";
+    return;
+  }
+
+  // Suggestions
+  suggestionList.innerHTML =
+    suggestions
+     .filter(s =>
+  s.name.toLowerCase().includes(q) ||
+  s.category.toLowerCase().includes(q)
+)
+      .map(s => `
+        <li>
+          <a href="${s.link}" class="hover:underline">
+            ${s.name}
+          </a>
+        </li>
+      `)
+      .join("");
+
+  // Products
+  productList.innerHTML =
+    products
+      .filter(p =>
+        p.name.toLowerCase().includes(q) ||
+        p.category.toLowerCase().includes(q)
+      )
+      .map(p => `
+        <a href="${p.link}" class="flex gap-4 items-center">
+          <img src="${p.img}" class="w-14 h-14 rounded object-cover" />
+          <div>
+            <p class="text-sm font-medium">${p.name}</p>
+            <p class="text-sm text-gray-500">${p.price}</p>
+          </div>
+        </a>
+      `)
+      .join("");
+});
+["heroTitle","heroSub","heroCta","heroCard"].forEach((id, i) => {
+  const el = document.getElementById(id);
+  if (el) {
+    setTimeout(() => {
+      el.classList.add("opacity-100","translate-y-0","translate-x-0");
+    }, 150 + i * 200);
+  }
+});
+/* ---------------------------
+   SHOW "SOLD OUT" BADGE IF STOCK = 0
+---------------------------- */
+document.querySelectorAll("[data-stock]").forEach((card) => {
+  const stock = card.getAttribute("data-stock");
+
+  if (Number(stock) === 0) {
+    const badge = document.createElement("div");
+    badge.innerText = "SOLD OUT";
+    badge.className =
+      "absolute top-2 left-2 bg-red-600 text-white text-xs px-2 py-1 rounded shadow";
+    card.querySelector("div.relative").appendChild(badge);
+
+    // disable Add-to-cart button if exists
+    const btn = card.querySelector("button");
+    if (btn) {
+      btn.disabled = true;
+      btn.classList.add("bg-gray-300", "text-gray-600", "cursor-not-allowed");
+      btn.innerText = "Out of Stock";
+    }
+  }
+});
+
+
+
+/* ---------------------------
+   STOCK FILTER (DESKTOP + MOBILE)
+---------------------------- */
+const productsGrid = document.getElementById("productsGrid3");
+
+document.querySelectorAll(".filter-check").forEach(cb => {
+  cb.addEventListener("change", applyStockFilter);
+});
+
+function applyStockFilter() {
+  const checked = Array.from(
+    document.querySelectorAll(".filter-check:checked")
+  ).map(cb => cb.value);
+
+  productsGrid.querySelectorAll("article[data-stock]").forEach(card => {
+    const stock = Number(card.dataset.stock);
+
+    let visible = true;
+
+    if (checked.length) {
+      visible =
+        (checked.includes("in_stock") && stock > 0) ||
+        (checked.includes("out_of_stock") && stock === 0);
+    }
+
+    card.style.display = visible ? "" : "none";
+  });
+}
+/* ---------------------------
+   MOBILE FILTER PANEL
+---------------------------- */
+const filterOpen = document.getElementById("filterOpen");
+const filterClose = document.getElementById("filterClose");
+const mobileFilter = document.getElementById("mobileFilter");
+
+filterOpen?.addEventListener("click", () => {
+  mobileFilter.classList.remove("translate-x-full");
+  overlay.classList.remove("hidden");
+});
+
+filterClose?.addEventListener("click", closeMobileFilter);
+overlay.addEventListener("click", closeMobileFilter);
+
+function closeMobileFilter() {
+  mobileFilter.classList.add("translate-x-full");
+  overlay.classList.add("hidden");
+}
+
+/* ---------------------------
+   PRICE SORT
+---------------------------- */
+const sortSelect = document.getElementById("sortSelect");
+
+if (sortSelect && productsGrid) {
+  sortSelect.addEventListener("change", () => {
+    const cards = Array.from(
+      productsGrid.querySelectorAll("article[data-price]")
+    );
+
+    if (sortSelect.value === "price_high") {
+      cards.sort((a, b) => b.dataset.price - a.dataset.price);
+    }
+
+    if (sortSelect.value === "price_low") {
+      cards.sort((a, b) => a.dataset.price - b.dataset.price);
+    }
+
+    cards.forEach(card => productsGrid.appendChild(card));
+  });
+}
+/* ---------------------------
+   PRICE RANGE FILTER
+---------------------------- */
+const priceMinInput = document.getElementById("priceMin");
+const priceMaxInput = document.getElementById("priceMax");
+
+priceMinInput.addEventListener("input", applyPriceFilter);
+priceMaxInput.addEventListener("input", applyPriceFilter);
+
+function applyPriceFilter() {
+  const min = Number(priceMinInput.value) || 0;
+  const max = Number(priceMaxInput.value) || Infinity;
+
+  productsGrid.querySelectorAll("article[data-price]").forEach(card => {
+    const price = Number(card.dataset.price);
+
+    const visible = price >= min && price <= max;
+    card.style.display = visible ? "" : "none";
+  });
+}
+const priceMinMobile = document.getElementById("priceMinMobile");
+const priceMaxMobile = document.getElementById("priceMaxMobile");
+
+function applyPriceFilterMobile() {
+  const min = Number(priceMinMobile.value) || 0;
+  const max = Number(priceMaxMobile.value) || Infinity;
+
+  productsGrid.querySelectorAll("article[data-price]").forEach(card => {
+    const price = Number(card.dataset.price);
+    card.style.display = price >= min && price <= max ? "" : "none";
+  });
+}
+
+priceMinMobile?.addEventListener("input", applyPriceFilterMobile);
+priceMaxMobile?.addEventListener("input", applyPriceFilterMobile);
+
+const sortSelectMobile = document.getElementById("sortSelectMobile");
+
+sortSelectMobile?.addEventListener("change", () => {
+  sortSelect.value = sortSelectMobile.value;
+  sortSelect.dispatchEvent(new Event("change"));
+});
+/* LISTENERS */
+document.querySelectorAll(
+  ".filter-check, .collection-check"
+).forEach(cb => cb.addEventListener("change", applyAllFilters));
+
+priceMinInput?.addEventListener("input", applyAllFilters);
+priceMaxInput?.addEventListener("input", applyAllFilters);
+priceMinMobile?.addEventListener("input", applyAllFilters);
+priceMaxMobile?.addEventListener("input", applyAllFilters);
+/* ==========================
+   CART SYSTEM (LOCALSTORAGE)
+========================== */
+function showPopup(name, price, imageUrl) {
+
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  let existing = cart.find(item => item.name === name);
+
+  if(existing){
+    existing.qty += 1;
+  } else {
+    cart.push({
+      name: name,
+      price: price,
+      image: imageUrl,
+      qty: 1
+    });
+  }
+
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+  const popup = document.getElementById("addedToCartPopup");
+  document.getElementById("popupImg").src = imageUrl;
+
+  popup.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
+
+  setTimeout(() => closePopup(), 8000);
+}
+/* ==========================
+   IMAGE ZOOM SYSTEM
+========================== */
+function openZoom(imageSrc) {
+  document.getElementById("zoomImage").src = imageSrc;
+  document.getElementById("zoomModal").classList.remove("hidden");
+  document.getElementById("zoomModal").classList.add("flex");
+}
+
+function closeZoom() {
+  document.getElementById("zoomModal").classList.add("hidden");
+  document.getElementById("zoomModal").classList.remove("flex");
+}
+</script>
+<!-- ZOOM MODAL -->
+<div id="zoomModal"
+     class="fixed inset-0 bg-black bg-opacity-80 hidden items-center justify-center z-[9999]">
+
+    <!-- Close Button -->
+    <span onclick="closeZoom()"
+          class="absolute top-5 right-8 text-white text-4xl cursor-pointer">
+        &times;
+    </span>
+
+    <!-- Zoom Image -->
+    <img id="zoomImage"
+         class="max-h-[90%] max-w-[90%] rounded-lg shadow-lg">
+</div>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-xl mx-auto p-6">
+  <h1 class="text-2xl font-semibold mb-4">Checkout</h1>
+
+<button onclick="checkoutWhatsApp()" 
+class="w-full bg-black text-white py-3">
+Continue on WhatsApp
+</button>
+</div>
+
+<script>
+function checkoutWhatsApp() {
+
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  if (cart.length === 0) {
+    alert("Cart is empty");
+    return;
+  }
+
+  let msg = "Hello, I want to order:\n\n";
+  let total = 0;
+
+  cart.forEach(function(item, index) {
+
+    total += item.price * item.qty;
+
+    msg += "Product " + (index + 1) + ": " + item.name + "\n";
+    msg += "Qty: " + item.qty + "\n";
+    msg += "Price: Rs " + item.price + "\n";
+    msg += "Image: " + item.image + "\n\n";
+
+  });
+
+  msg += "Total: Rs " + total;
+
+  var url = "https://wa.me/919600079905?text=" + encodeURIComponent(msg);
+
+  window.open(url, "_blank");
+}
+</script>
+</body>
+</html>
